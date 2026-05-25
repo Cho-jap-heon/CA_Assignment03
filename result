@@ -1,0 +1,15 @@
+PC: 0x00000000 | ALU Result:         10
+PC: 0x00000004 | ALU Result:          5
+PC: 0x00000008 | ALU Result:         15
+PC: 0x0000000c | ALU Result:         15
+PC: 0x00000010 | ALU Result:          0
+PC: 0x00000014 | ALU Result:         15
+PC: 0x00000018 | ALU Result:          0
+PC: 0x0000001c | ALU Result:         50
+PC: 0x00000020 | ALU Result:         50
+PC: 0x00000024 | ALU Result:          0
+PC: 0x00000028 | ALU Result:          0
+PC: 0x0000002c | ALU Result:          0
+PC: 0x00000030 | ALU Result:          x
+PC: 0x00000034 | ALU Result:          x
+PC: 0x00000038 | ALU Result:          x
